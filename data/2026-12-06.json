@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "timestamp": "2026-12-06T09:57:20.362905",
+  "timestamp": "2026-12-06T19:56:11.817866",
   "source": "simulated",
   "products": [
     {
@@ -11,10 +11,10 @@
       "capacity": "16GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345001.html",
-      "price": 320.63,
-      "original_price": null,
+      "price": 303.59,
+      "original_price": 349.13,
       "in_stock": true,
-      "coupon": 10.96
+      "coupon": null
     },
     {
       "id": "100012345002",
@@ -24,7 +24,7 @@
       "capacity": "32GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345002.html",
-      "price": 625.16,
+      "price": 582.41,
       "original_price": null,
       "in_stock": true,
       "coupon": null
@@ -37,7 +37,7 @@
       "capacity": "16GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345003.html",
-      "price": 443.97,
+      "price": 493.97,
       "original_price": null,
       "in_stock": true,
       "coupon": null
@@ -50,9 +50,9 @@
       "capacity": "32GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345004.html",
-      "price": 776.27,
-      "original_price": 892.71,
-      "in_stock": true,
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
       "coupon": null
     },
     {
@@ -63,10 +63,10 @@
       "capacity": "16GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345005.html",
-      "price": 396.85,
-      "original_price": 456.38,
+      "price": 405.16,
+      "original_price": null,
       "in_stock": true,
-      "coupon": 11.53
+      "coupon": null
     },
     {
       "id": "100012345006",
@@ -76,10 +76,10 @@
       "capacity": "32GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345006.html",
-      "price": 693.32,
+      "price": 721.5,
       "original_price": null,
       "in_stock": true,
-      "coupon": 21.94
+      "coupon": 15.19
     },
     {
       "id": "100012345007",
@@ -89,7 +89,7 @@
       "capacity": "16GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345007.html",
-      "price": 266.09,
+      "price": 255.29,
       "original_price": null,
       "in_stock": true,
       "coupon": null
@@ -102,10 +102,10 @@
       "capacity": "32GB",
       "type": "DDR4",
       "url": "https://item.jd.com/100012345008.html",
-      "price": 501.21,
+      "price": null,
       "original_price": null,
-      "in_stock": true,
-      "coupon": 13.3
+      "in_stock": false,
+      "coupon": null
     },
     {
       "id": "100012345009",
@@ -115,10 +115,10 @@
       "capacity": "16GB",
       "type": "DDR5",
       "url": "https://item.jd.com/100012345009.html",
-      "price": 366.83,
+      "price": 424.12,
       "original_price": null,
       "in_stock": true,
-      "coupon": 16.87
+      "coupon": 28.1
     },
     {
       "id": "100012345010",
@@ -128,10 +128,10 @@
       "capacity": "32GB",
       "type": "DDR5",
       "url": "https://item.jd.com/100012345010.html",
-      "price": 783.4,
+      "price": 710.71,
       "original_price": null,
       "in_stock": true,
-      "coupon": 13.3
+      "coupon": null
     },
     {
       "id": "100012345011",
@@ -141,8 +141,8 @@
       "capacity": "32GB",
       "type": "DDR5",
       "url": "https://item.jd.com/100012345011.html",
-      "price": 974.59,
-      "original_price": 1120.78,
+      "price": 962.63,
+      "original_price": null,
       "in_stock": true,
       "coupon": null
     },
@@ -154,9 +154,9 @@
       "capacity": "64GB",
       "type": "DDR5",
       "url": "https://item.jd.com/100012345012.html",
-      "price": null,
+      "price": 1880.18,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null
     }
   ]
